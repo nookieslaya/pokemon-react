@@ -70,7 +70,7 @@ export function PokemonCard({
                 key={type}
                 variant="outline"
                 size="sm"
-                className="h-7 rounded-full border-none text-[11px] px-3 py-0 capitalize shadow-sm bg-white/20"
+                className="h-7 rounded-full border-none text-[11px] px-3 py-0 capitalize shadow-sm bg-white/20 hover:bg-transparent"
                 style={{
                   color: "#ffffff",
                 }}
