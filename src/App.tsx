@@ -112,7 +112,7 @@ function App() {
           )}
 
           {loading && !pokemons.length && (
-            <p className="text-center text-gray-400 mt-6">Ładuję Pokédex...</p>
+            <p className="text-center text-gray-400 mt-6">Loading...</p>
           )}
         </main>
       </div>
